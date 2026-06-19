@@ -10,11 +10,11 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "discord.js": "^14.19.3"
+    "discord.js": "^14.19.3",
+    "tsx": "^4.21.0"
   },
   "devDependencies": {
     "@types/node": "^25.3.3",
-    "tsx": "^4.21.0",
     "typescript": "^6.0.3"
   }
 }
